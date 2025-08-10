@@ -3,7 +3,7 @@ cmake_minimum_required(VERSION 3.20)
 set(CMAKE_CXX_STANDARD 11)
 
 # config settings
-set(SKETCH_NAME "Arduino-template") # project name also change the root_dir name and the .ino name to the same thing
+set(SKETCH_NAME "Arduino-P2P-communication") # project name also change the root_dir name and the .ino name to the same thing
 
 set(ARDUINO_CLI_DIR "$ENV{HOME}/.arduino15") # path to the .arduino15 directory
 set(ARDUINO_DIR "$ENV{HOME}/Arduino") # path to the Arduino directory 
